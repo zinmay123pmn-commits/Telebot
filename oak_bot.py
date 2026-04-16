@@ -1,8 +1,8 @@
-import telebot
+Configuration telebot
 import google.generativeai as genai
 
 # Configuration
-TELEGRAM_TOKEN = "8434589065:AAGssfbCrmAiCcE6O0khBPQpT-P1lsZEayM"
+TELEGRAM_TOKEN = "8673803138:AAEYjvCCGoAIxITNn0B-n7am7A6drmzoMrI"
 GEMINI_API_KEY = "AQ.Ab8RN6J0JfGoR7ZQQgTO5_7_7I76Y62PI3uqCJapNTT3tiHaQw"
 
 genai.configure(api_key=GEMINI_API_KEY)
