@@ -1,4 +1,3 @@
-Configuration telebot
 import google.generativeai as genai
 
 # Configuration
